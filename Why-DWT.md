@@ -28,7 +28,7 @@ To create expressions in a knowledge graph using DWT, all you have to do is writ
 
 
 # DWT is easy to query
-To query for all the things you like, you would enter `I #like /it`. To query for all the reasons you like Democrats, `(I #like Democrats) ##because /it`. 
+To query for all the things you like, you would enter `I #like /it`. To query for all the reasons you like Democrats, `(I #like Democrats) #because /it`. 
 
 DWT offers set operations. For instance, to find everything you need Bob or Mary to do by Friday, you could query, `I #need (Bob | Mary) #to (/it #by Friday)".
 
